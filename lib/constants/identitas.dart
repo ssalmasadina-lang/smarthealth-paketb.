@@ -1,5 +1,5 @@
-// IDENTITAS MAHASISWA (WAJIB DIGANTI DENGAN DATA ANDA)
-const String namaMahasiswa = 'NAMA LENGKAP ANDA';
-const String nimMahasiswa = 'NIM ANDA';
-const String kelasMahasiswa = 'KELAS ANDA';
-const String prodiMahasiswa = 'PROGRAM STUDI ANDA';
+// IDENTITAS MAHASISWA
+const String namaMahasiswa = 'ISI NAMA LENGKAP';
+const String nimMahasiswa = 'ISI NIM';
+const String kelasMahasiswa = 'ISI KELAS';
+const String prodiMahasiswa = 'ISI PROGRAM STUDI';
